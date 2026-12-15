@@ -375,7 +375,7 @@ void viewSalesReport(List<Order> orders, List<Customer> customers) {
     print('(No customers)');
   } else {
     for (var customer in customers) {
-      print('${customer.name}: \$${customer.phone}');
+      print('${customer.name}: \$${customer.totalSpent}');
     }
   }
 
