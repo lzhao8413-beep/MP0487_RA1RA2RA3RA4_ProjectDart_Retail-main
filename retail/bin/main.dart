@@ -288,7 +288,7 @@ Map<String, int> createNewOrder(
     };
   }
 
-  double totalPrice = selectedProduct.price + orderQuantity;
+  double totalPrice = selectedProduct.price * orderQuantity;
 
   // Create order
   Order newOrder = Order(
