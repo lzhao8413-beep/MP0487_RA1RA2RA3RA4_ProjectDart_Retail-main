@@ -1,0 +1,13 @@
+name: retail_manager
+description: A comprehensive command-line retail business management system for handling products, inventory, customers, orders, and sales transactions.
+version: 1.0.0
+repository: https://github.com/my_org/retail_manager
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
